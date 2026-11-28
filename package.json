@@ -1,0 +1,60 @@
+{
+  "name": "@sentirilabs/commitbench",
+  "version": "0.1.0",
+  "description": "Sentiri CommitBench — Agent-agnostic BYO-repo coding benchmark runner: replay your own merged git commits against hidden shipped tests.",
+  "author": "Sentiri Labs <tools@sentirilabs.com> (https://sentirilabs.com)",
+  "license": "MIT",
+  "homepage": "https://sentirilabs.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sentirilabs/commitbench.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sentirilabs/commitbench/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "bin": {
+    "sentiri-commitbench": "./dist/cli.js",
+    "commitbench": "./dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "assets",
+    "examples",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "node src/cli.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "sentiri",
+    "sentiri-labs",
+    "llm",
+    "benchmark",
+    "coding-agent",
+    "local-llm",
+    "eval",
+    "git",
+    "cli"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

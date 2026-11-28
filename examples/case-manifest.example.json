@@ -1,0 +1,14 @@
+{
+  "name": "Example: Fix trailing comma parsing",
+  "repo": "/absolute/path/to/your/git/repo",
+  "commit": "REPLACE_WITH_MERGED_COMMIT_SHA",
+  "prompt": "Fix the config parser so trailing commas in object literals are accepted without error.",
+  "prompt_file": null,
+  "clear": [],
+  "hidden_tests": [
+    "test/parser.test.ts"
+  ],
+  "hidden_from": null,
+  "setup_command": null,
+  "test_command": "node --test test/parser.test.ts"
+}

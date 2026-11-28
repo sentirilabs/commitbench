@@ -1,0 +1,14 @@
+[
+  {
+    "name": "qwen35-q4",
+    "command": "opencode run --model ollama/qwen3.5:35b-q4 --prompt {prompt}"
+  },
+  {
+    "name": "qwen35-q8",
+    "command": "opencode run --model ollama/qwen3.5:35b-q8 --prompt {prompt}"
+  },
+  {
+    "name": "aider-local",
+    "command": "aider --yes --no-auto-commits --message-file {prompt_file}"
+  }
+]

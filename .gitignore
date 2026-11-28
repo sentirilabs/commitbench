@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tgz
+.commitbench-results/
+coverage/
+.DS_Store
+Thumbs.db

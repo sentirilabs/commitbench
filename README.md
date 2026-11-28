@@ -70,6 +70,7 @@ Want to verify that your local `llama-server`, `vLLM`, or `Ollama` seat won't bl
 
 <p align="center">
   Built by <strong><a href="https://sentirilabs.com">Sentiri Labs</a></strong> ·
+  <a href="https://x.com/SlipgateAU">@SlipgateAU</a> ·
   <a href="mailto:tools@sentirilabs.com">tools@sentirilabs.com</a> ·
   <a href="./LICENSE">MIT License</a>
 </p>

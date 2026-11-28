@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import path from "node:path";
 import { parseArgs } from "node:util";
 import { loadCases, validateCase } from "./manifest.ts";
@@ -7,7 +8,8 @@ import { diffReports, renderDiffMarkdown, renderMarkdownScoreboard } from "./rep
 import { parseArmSpec, runCaseOnArm } from "./runner.ts";
 import type { ArmSpec, BenchmarkReport, CaseRunResult } from "./types.ts";
 
-const VERSION = "0.1.0";
+const require = createRequire(import.meta.url);
+const { version: VERSION } = require("../package.json") as { version: string };
 
 const HELP = `Sentiri CommitBench v${VERSION} — Sentiri Labs (https://sentirilabs.com)
 Agent-agnostic BYO-repo benchmark runner: replay your own merged git commits

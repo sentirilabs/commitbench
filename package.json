@@ -1,6 +1,6 @@
 {
   "name": "@sentirilabs/commitbench",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Sentiri CommitBench — Agent-agnostic BYO-repo coding benchmark runner: replay your own merged git commits against hidden shipped tests.",
   "author": "Sentiri Labs <tools@sentirilabs.com> (https://sentirilabs.com)",
   "license": "MIT",
